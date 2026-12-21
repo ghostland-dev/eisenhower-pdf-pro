@@ -13,6 +13,7 @@ import { Plus, Sparkles } from "lucide-react";
 import { QuadrantType } from "@/types/task";
 import { taskSchema } from "@/lib/validation";
 import { useToast } from "@/hooks/use-toast";
+import { isSupabaseConfigured } from "@/integrations/supabase/client";
 import { TaskBreakdownDialog } from "./TaskBreakdownDialog";
 
 interface TaskInputProps {
@@ -139,15 +140,17 @@ export const TaskInput = ({ onAddTask }: TaskInputProps) => {
             <Plus className="w-4 h-4 mr-2" />
             Ajouter
           </Button>
-          <Button
-            type="button"
-            variant="secondary"
-            onClick={handleBreakdownClick}
-            disabled={!taskText.trim()}
-          >
-            <Sparkles className="w-4 h-4 mr-2" />
-            Découper avec IA
-          </Button>
+          {isSupabaseConfigured && (
+            <Button
+              type="button"
+              variant="secondary"
+              onClick={handleBreakdownClick}
+              disabled={!taskText.trim()}
+            >
+              <Sparkles className="w-4 h-4 mr-2" />
+              Découper avec IA
+            </Button>
+          )}
         </div>
       </div>
     </form>

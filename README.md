@@ -1,26 +1,24 @@
 # Eisenhower Matrix Pro
 
-Task manager based on the Eisenhower matrix, with PDF export.
+[![CI](https://github.com/ghostland-dev/eisenhower-pdf-pro/actions/workflows/ci.yml/badge.svg)](https://github.com/ghostland-dev/eisenhower-pdf-pro/actions/workflows/ci.yml)
+[![Docs](https://github.com/ghostland-dev/eisenhower-pdf-pro/actions/workflows/pages.yml/badge.svg)](https://ghostland-dev.github.io/eisenhower-pdf-pro/)
+[![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+
+A task manager built on the Eisenhower matrix. Sort each task by urgency and importance, see what to do first, and export the result to PDF. Tasks stay in your browser: no account and no server.
+
+**[Live demo](https://ghostland-dev.github.io/eisenhower-pdf-pro/demo/)** · **[Documentation](https://ghostland-dev.github.io/eisenhower-pdf-pro/)**
 
 ## Features
 
-- Four-quadrant prioritisation
-- Supabase persistence
-- PDF export
+- Four quadrants: do, schedule, delegate, eliminate
+- Saved automatically in the browser
+- PDF export of the whole matrix
+- Optional: split a task into steps with an AI model, through a Supabase function
 
-## Tech Stack
+The interface is in French.
 
-- Vite
-- React
-- TypeScript
-- Tailwind CSS
-- shadcn/ui (Radix UI)
-- TanStack Query
-- React Router
-- Supabase
-- jsPDF
-
-## Getting Started
+## Quick start
 
 ```bash
 git clone https://github.com/ghostland-dev/eisenhower-pdf-pro.git
@@ -29,28 +27,13 @@ npm install
 npm run dev
 ```
 
-Other scripts:
+Open http://localhost:8080.
 
-- `npm run build`: vite build
-- `npm run lint`: eslint .
-- `npm run preview`: vite preview
+## Tech stack
 
-> The committed `.env` contains placeholder values only. Replace them with your own credentials locally.
-
-## Deploy
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fghostland-dev%2Feisenhower-pdf-pro)
-
-Click the button to deploy your own copy on Vercel in one step.
-
-Set these environment variables in the Vercel project settings (see `.env.example`):
-
-- `VITE_SUPABASE_PUBLISHABLE_KEY`
-- `VITE_SUPABASE_URL`
+React, TypeScript, Vite, Tailwind CSS, shadcn/ui, jsPDF, Zod.
 
 ## Author
 
-**Ismail.M**, Software Engineer & DevOps
-
-- GitHub: [@ghostland-dev](https://github.com/ghostland-dev)
-- Website: [ismail-mouyahada.com](https://www.ismail-mouyahada.com)
+**Ismail Mouyahada**, Software Engineer and DevSecOps
+[GitHub](https://github.com/ghostland-dev) · [LinkedIn](https://www.linkedin.com/in/ismail-mouyahada/) · [Website](https://www.ismail-mouyahada.com)
