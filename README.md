@@ -7,7 +7,8 @@
 
 A task manager built on the Eisenhower matrix. Sort each task by urgency and importance, see what to do first, and export the result to PDF. Tasks stay in your browser: no account and no server.
 
-**[Live demo](https://ghostland-dev.github.io/eisenhower-pdf-pro/demo/)** · **[Documentation](https://ghostland-dev.github.io/eisenhower-pdf-pro/)**
+- [Live demo](https://ghostland-dev.github.io/eisenhower-pdf-pro/demo/)
+- [Documentation](https://ghostland-dev.github.io/eisenhower-pdf-pro/)
 
 ## Features
 
@@ -36,4 +37,6 @@ React, TypeScript, Vite, Tailwind CSS, shadcn/ui, jsPDF, Zod.
 ## Author
 
 **Ismail Mouyahada**, Software Engineer and DevSecOps
-[GitHub](https://github.com/ghostland-dev) · [LinkedIn](https://www.linkedin.com/in/ismail-mouyahada/) · [Website](https://www.ismail-mouyahada.com)
+- [GitHub](https://github.com/ghostland-dev)
+- [LinkedIn](https://www.linkedin.com/in/ismail-mouyahada/)
+- [Website](https://www.ismail-mouyahada.com)
